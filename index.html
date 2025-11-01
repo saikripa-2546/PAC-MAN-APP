@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pac-Man 2.0: The Reimagined Maze</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🎮 Pac-Man 2.0: The Reimagined Maze</h1>
+            <div class="game-info">
+                <div class="info-item">
+                    <span class="label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Level:</span>
+                    <span id="level">1</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Lives:</span>
+                    <span id="lives">3</span>
+                </div>
+            </div>
+        </header>
+        
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            <div id="gameOverlay" class="overlay hidden">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">Game Paused</h2>
+                    <p id="overlayMessage">Press SPACE to continue</p>
+                    <button id="restartBtn" class="hidden">Restart Game</button>
+                </div>
+            </div>
+            
+            <div id="genderOverlay" class="overlay">
+                <div class="overlay-content">
+                    <h2>Choose Your Gender! </h2>
+                    <p>Select your preferred theme to start the game:</p>
+                    <div style="display: flex; gap: 20px; justify-content: center; margin-top: 20px;">
+                        <button id="boyBtn" class="theme-btn">👦 Boy </button>
+                        <button id="girlBtn" class="theme-btn">👧 Girl </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-item">
+                <span class="control-key">WASD / Arrow Keys</span>
+                <span class="control-desc">Move</span>
+            </div>
+            <div class="control-item">
+                <span class="control-key">ENTER / J</span>
+                <span class="control-desc">Shoot</span>
+            </div>
+            <div class="control-item">
+                <span class="control-key">SPACE</span>
+                <span class="control-desc">Pause</span>
+            </div>
+            <div class="control-item">
+                <span class="control-key">Shield</span>
+                <span class="control-desc">60s Protection</span>
+            </div>
+        </div>
+        
+        <div class="features">
+            <h3>🎯 Special Features</h3>
+            <ul>
+                <li>🔫 Weapon System: Shoot bullets at ghosts to eliminate them (20 ammo)</li>
+                <li>🛡️ Protective Shield: 60-second invincibility with timer</li>
+                <li>🏰 Haunted Mansion: Spooky themed mazes on levels 3-5</li>
+                <li>👻 Personality AI: Each ghost has unique behavior patterns</li>
+                <li>✨ Power-ups: Speed, Shield (60s), and Time Freeze</li>
+                <li>🌀 Teleporters: Instant maze navigation</li>
+                <li>🔥 Dynamic Maze: Three unique layouts that rotate</li>
+            </ul>
+        </div>
+        
+        <div class="ghost-info">
+            <h3>👻 Ghost Personalities</h3>
+            <ul>
+                <li><span class="ghost-red">Blinky (Red)</span>: Gets faster with fewer lives remaining</li>
+                <li><span class="ghost-pink">Pinky (Pink)</span>: Deceptive retreats and ambush tactics</li>
+                <li><span class="ghost-cyan">Inky (Cyan)</span>: Unpredictable random movement patterns</li>
+                <li><span class="ghost-orange">Clyde (Orange)</span>: Strategic patrols near power-ups</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
+
